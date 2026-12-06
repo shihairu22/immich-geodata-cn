@@ -21,11 +21,11 @@
 # 如何使用
 
 ### 1. 下载数据
-在 [Release 页面](https://github.com/ZingLix/immich-geodata-cn/releases/latest) 下载 geodata.zip 和 i18n-iso-countries.zip 两个文件并解压
+在 [Release 页面](https://github.com/shihairu22/immich-geodata-cn/releases/latest) 下载 geodata.zip 和 i18n-iso-countries.zip 两个文件并解压
 
 数据发布分为以下两类：  
-- 🔄 [**自动更新版**](https://github.com/ZingLix/immich-geodata-cn/releases/tag/auto-release)：更新更频繁，推荐使用。但由于数据源可能发生变化，偶尔会导致生成的文件不可用。如遇问题可切换至手动发布版并提交 issue。  
-- 🛠️ [**手动发布版**](https://github.com/ZingLix/immich-geodata-cn/releases)：相对稳定，适合作为备用选项。
+- 🔄 [**自动更新版**](https://github.com/shihairu22/immich-geodata-cn/releases/tag/auto-release)：更新更频繁，推荐使用。但由于数据源可能发生变化，偶尔会导致生成的文件不可用。如遇问题可切换至手动发布版并提交 issue。  
+- 🛠️ [**手动发布版**](https://github.com/shihairu22/immich-geodata-cn/releases)：相对稳定，适合作为备用选项。
 
 文件名以 `_full` 结尾的版本数据量更大，在边界位置识别上表现更好，但可能会降低识别速度。  
 
@@ -97,7 +97,7 @@ volumes:
 # cd geodata  在 geodata 目录下进行操作
 
 # 下载脚本
-curl -o update.sh https://raw.githubusercontent.com/ZingLix/immich-geodata-cn/refs/heads/main/geodata/update.sh
+curl -o update.sh https://raw.githubusercontent.com/shihairu22/immich-geodata-cn/refs/heads/main/geodata/update.sh
 
 # 运行更新脚本，参数为你需要的版本，例如 geodata_admin_2
 bash update.sh geodata_admin_2
